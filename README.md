@@ -10,6 +10,7 @@ Linux port list not covered by Nura wiki
 | Samsung Galaxy S10e | Exynos 9820 | https://github.com/pulpoff/linux-beyond0lte
 | Jlinksz ZH960 | MediaTek MT6582 | https://github.com/dolbaras/zh960-mainline-linux |
 | Huawei Honor Holly | MediaTek MT6582 | https://git.furylogic.com/Mr-DS-ML-85/pmos-holly-u19 |
+| Lenovo Tab 7 (TB-7304X) | MediaTek MT6737M | https://github.com/g8row/pocketdeck/ |
 | Anbernic RG Rotate | Unisoc UMS512 | https://github.com/beebono/rg-rotate-linux
 # Downstream
 | Device | SoC | Link |
