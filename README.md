@@ -1,7 +1,7 @@
 # ai-linux-ports
-Mainline Linux port list not covered by Nura wiki
+Linux port list not covered by Nura wiki
 
-
+# Mainline
 | Device | SoC | Link |
 | --- | --- | --- |
 | Samsung Galaxy Tab A 10.1 (2019) | Exynos 7904 | https://github.com/Mollomm1/pmaports |
@@ -9,3 +9,7 @@ Mainline Linux port list not covered by Nura wiki
 | Jlinksz ZH960 | MediaTek MT6582 | https://github.com/dolbaras/zh960-mainline-linux |
 | Huawei Honor Holly | MediaTek MT6582 | https://git.furylogic.com/Mr-DS-ML-85/pmos-holly-u19 |
 | Anbernic RG Rotate | Unisoc UMS512 | https://github.com/beebono/rg-rotate-linux
+# Downstream
+| Device | SoC | Link |
+| --- | --- | --- |
+| Alldocube iPlay 50 mini Pro | MediaTek Helio G99 | https://github.com/snowopsdev/omarchy-iplay50-mini-pro |
