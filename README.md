@@ -5,6 +5,7 @@ Linux port list not covered by Nura wiki
 | Device | SoC | Link |
 | --- | --- | --- |
 | Samsung Galaxy Tab A 10.1 (2019) | Exynos 7904 | https://github.com/Mollomm1/pmaports |
+| Samsung Galaxy Tab S6 Lite LTE (SM-P615 / gta4xl) | Exynos 9611 | https://github.com/arhammahajan/gta4xl-linux |
 | Samsung Galaxy Tab S6 Lite LTE (SM-P610 / gta4xlwifi) | Exynos 9611 | https://github.com/Fabio-San/gta4xlwifi-mainline-pmos |
 | Samsung Galaxy S10e | Exynos 9820 | https://github.com/pulpoff/linux-beyond0lte
 | Jlinksz ZH960 | MediaTek MT6582 | https://github.com/dolbaras/zh960-mainline-linux |
