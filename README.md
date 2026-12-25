@@ -12,7 +12,8 @@ Linux port list not covered by Nura wiki
 | Jlinksz ZH960 | MediaTek MT6582 | https://github.com/dolbaras/zh960-mainline-linux |
 | Huawei Honor Holly | MediaTek MT6582 | https://git.furylogic.com/Mr-DS-ML-85/pmos-holly-u19 |
 | Lenovo Tab 7 (TB-7304X) | MediaTek MT6737M | https://github.com/g8row/pocketdeck/ |
-| Anbernic RG Rotate | Unisoc UMS512 | https://github.com/beebono/rg-rotate-linux
+| Anbernic RG Rotate | Unisoc UMS512 | https://github.com/beebono/rg-rotate-linux |
+| Samsung Galaxy Tab A8 (2021) SM-X200 | Unisoc UMS512 | https://github.com/librehat/gta8-sm-x200-linux |
 # Downstream
 | Device | SoC | Link |
 | --- | --- | --- |
