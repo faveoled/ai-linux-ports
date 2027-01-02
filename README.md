@@ -15,6 +15,7 @@ Linux port list not covered by Nura wiki
 | Lenovo Tab 7 (TB-7304X) | MediaTek MT6737M | https://github.com/g8row/pocketdeck/ |
 | Anbernic RG Rotate | Unisoc UMS512 | https://github.com/beebono/rg-rotate-linux |
 | Samsung Galaxy Tab A8 (2021) SM-X200 | Unisoc UMS512 | https://github.com/librehat/gta8-sm-x200-linux |
+| HOTWAV Note 13 Pro | Unisoc UMS9230 | https://github.com/skypro1111/hotwav-note13pro-linux/ |
 | Teclast P30 | Unisoc UMS9230 | https://github.com/xb-557/p30-mainline |
 | OnePlus Nord  | Qualcomm SM7250 | https://github.com/lazybrar/avicii-mainline |
 # Downstream
